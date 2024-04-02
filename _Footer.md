@@ -1,1 +1,1 @@
-_Citi Universal Adapter for Oracle NetSuite - v2024 _
+_Citi Universal Adapter for Oracle NetSuite - v2024_
